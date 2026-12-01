@@ -37,7 +37,7 @@
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="styles.css">
 
-  <!-- Datos estructurados. Si cambias precios o preguntas frecuentes, actualízalos también aquí. -->
+  <!-- Datos estructurados. Si cambias los formatos o las preguntas frecuentes, actualízalos también aquí. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -109,7 +109,6 @@
           }
         ],
         "availableLanguage": "es",
-        "priceRange": "45 € - 55 € por sesión",
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Sesiones y paquetes",
@@ -121,34 +120,7 @@
               "price": "0",
               "priceCurrency": "EUR",
               "availability": "https://schema.org/InStock",
-              "url": "https://pradomacat.com/#precios"
-            },
-            {
-              "@type": "Offer",
-              "name": "Sesión suelta",
-              "description": "1 sesión online de 90 minutos.",
-              "price": "55",
-              "priceCurrency": "EUR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://pradomacat.com/#precios"
-            },
-            {
-              "@type": "Offer",
-              "name": "Paquete 5 sesiones",
-              "description": "5 sesiones online de 90 minutos, válido durante 4 meses.",
-              "price": "250",
-              "priceCurrency": "EUR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://pradomacat.com/#precios"
-            },
-            {
-              "@type": "Offer",
-              "name": "Paquete 10 sesiones",
-              "description": "10 sesiones online de 90 minutos, válido durante 8 meses.",
-              "price": "450",
-              "priceCurrency": "EUR",
-              "availability": "https://schema.org/InStock",
-              "url": "https://pradomacat.com/#precios"
+              "url": "https://pradomacat.com/#formatos"
             }
           ]
         }
@@ -179,6 +151,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Son unos 30 minutos por videollamada. Nos conocemos, me cuentas qué buscas, te explico cómo trabajo y repasamos juntos si hay algo que haga desaconsejable la práctica de respiración. Si encaja, agendamos la primera sesión. Si no, no pasa nada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuestan las sesiones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hay sesión suelta y paquetes de 5 y 10 sesiones, en los que cada sesión sale más económica. Te cuento los precios en la llamada gratuita, cuando ya sepamos qué formato te encaja. Si prefieres saberlo antes, escríbeme a hola@pradomacat.com y te respondo."
             }
           },
           {
@@ -259,7 +239,7 @@
       <nav id="site-nav" class="site-nav" aria-label="Principal">
         <a href="#sesion">La sesión</a>
         <a href="#sobre-mi">Sobre mí</a>
-        <a href="#precios">Precios</a>
+        <a href="#formatos">Formatos</a>
         <a href="#preguntas">Preguntas</a>
         <a class="btn btn-small" href="https://calendly.com/pradomacat/exploratoria" target="_blank" rel="noopener" data-booking>Llamada gratuita</a>
       </nav>
@@ -422,20 +402,19 @@
       </div>
     </section>
 
-    <!-- 5. PRECIOS -->
-    <section id="precios" class="section section-sand">
+    <!-- 5. FORMATOS (sin precios por decisión de marketing, nov. 2026) -->
+    <section id="formatos" class="section section-sand">
       <div class="container">
         <header class="section-head">
           <p class="eyebrow">Sesiones y paquetes</p>
           <h2>Elige cómo empezar</h2>
-          <p>Todas las sesiones duran 90 minutos y son online. Precios en euros.</p>
+          <p>Todas las sesiones duran 90 minutos y son online. En la llamada gratuita vemos qué formato te encaja y te cuento el precio.</p>
         </header>
 
         <div class="plans">
           <article class="plan">
             <h3>Sesión suelta</h3>
             <p class="plan-desc">Para probar o para un momento puntual.</p>
-            <p class="price"><span class="price-amount">55&nbsp;€</span></p>
             <ul class="plan-list">
               <li>1 sesión de 90 min</li>
               <li>Pago por sesión</li>
@@ -447,10 +426,10 @@
             <p class="plan-tag">Recomendado</p>
             <h3>Paquete 5 sesiones</h3>
             <p class="plan-desc">Para darle continuidad a un tema durante unas semanas.</p>
-            <p class="price"><span class="price-amount">250&nbsp;€</span><span class="price-per">50&nbsp;€ por sesión</span></p>
             <ul class="plan-list">
               <li>5 sesiones de 90 min</li>
               <li>Válido durante 4 meses</li>
+              <li>Cada sesión sale más económica</li>
             </ul>
             <a class="btn" href="https://calendly.com/pradomacat/exploratoria" target="_blank" rel="noopener" data-booking>Empezar con una llamada gratuita</a>
           </article>
@@ -458,10 +437,10 @@
           <article class="plan plan-quiet">
             <h3>Paquete 10 sesiones</h3>
             <p class="plan-desc">Para un proceso más largo, a tu ritmo.</p>
-            <p class="price"><span class="price-amount">450&nbsp;€</span><span class="price-per">45&nbsp;€ por sesión</span></p>
             <ul class="plan-list">
               <li>10 sesiones de 90 min</li>
               <li>Válido durante 8 meses</li>
+              <li>El mejor precio por sesión</li>
             </ul>
             <a class="btn btn-ghost" href="https://calendly.com/pradomacat/exploratoria" target="_blank" rel="noopener" data-booking>Empezar con una llamada gratuita</a>
           </article>
@@ -491,6 +470,10 @@
           <details>
             <summary>¿Qué pasa en la llamada gratuita?</summary>
             <p>Son unos 30 minutos por videollamada. Nos conocemos, me cuentas qué buscas, te explico cómo trabajo y repasamos juntos si hay algo que haga desaconsejable la práctica de respiración. Si encaja, agendamos la primera sesión. Si no, no pasa nada.</p>
+          </details>
+          <details id="cuanto-cuesta">
+            <summary>¿Cuánto cuestan las sesiones?</summary>
+            <p>Hay sesión suelta y paquetes de 5 y 10 sesiones, en los que cada sesión sale más económica. Te cuento los precios en la llamada gratuita, cuando ya sepamos qué formato te encaja. Si prefieres saberlo antes, escríbeme a <a href="mailto:hola@pradomacat.com" data-email>hola@pradomacat.com</a> y te respondo.</p>
           </details>
           <details>
             <summary>¿Las sesiones son online?</summary>

@@ -35,7 +35,7 @@ test("la foto mantiene la proporción 4:5", async ({ page }) => {
   expect(box.height / box.width).toBeCloseTo(1.25, 1);
 });
 
-for (const id of ["sesion", "sobre-mi", "precios", "preguntas"]) {
+for (const id of ["sesion", "sobre-mi", "formatos", "preguntas"]) {
   test(`el enlace #${id} deja el contenido justo bajo la cabecera`, async ({ page }) => {
     await openPage(page);
     await jumpTo(page, `#${id}`);
@@ -52,10 +52,10 @@ for (const id of ["sesion", "sobre-mi", "precios", "preguntas"]) {
   });
 }
 
-test("al ir a Precios, las tarjetas se ven enteras (escritorio)", async ({ page }, info) => {
+test("al ir a Formatos, las tarjetas se ven enteras (escritorio)", async ({ page }, info) => {
   test.skip(info.project.name !== "desktop", "En móvil las tarjetas van en columna");
   await openPage(page);
-  await jumpTo(page, "#precios");
+  await jumpTo(page, "#formatos");
   const { bottom, vh } = await page.evaluate(() => ({
     bottom: document.querySelector(".plans").getBoundingClientRect().bottom,
     vh: window.innerHeight,
@@ -77,7 +77,7 @@ test("el menú móvil abre y cierra", async ({ page }, info) => {
   await toggle.click();
   await expect(page.locator("#site-nav")).toBeVisible();
   await expect(toggle).toHaveAttribute("aria-expanded", "true");
-  await page.locator('#site-nav a[href="#precios"]').click();
+  await page.locator('#site-nav a[href="#formatos"]').click();
   await expect(page.locator("#site-nav")).toBeHidden();
 });
 

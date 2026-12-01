@@ -31,7 +31,7 @@ marca pequeños detalles.
 
 ## Tipografía
 
-- **Serif** (`--font-serif`, Iowan / Palatino / Georgia): títulos, antetítulos en cursiva, precios, cita y marca.
+- **Serif** (`--font-serif`, Iowan / Palatino / Georgia): títulos, antetítulos en cursiva, cita y marca.
 - **Sans** (`--font-sans`, fuentes del sistema): cuerpo de texto e interfaz.
 - Son fuentes del sistema: no se cargan fuentes externas.
 
@@ -39,7 +39,7 @@ marca pequeños detalles.
 |---|---|---|
 | `--fs-h1` | `clamp(2.3rem, 6.5vw, 3.9rem)` | Titular del inicio |
 | `--fs-h2` | `clamp(1.8rem, 4.2vw, 2.6rem)` | Títulos de sección |
-| `--fs-display` / `--fs-display-sm` | 2.6rem / 2.4rem | Precios / números de los pasos |
+| `--fs-display` / `--fs-display-sm` | 2.6rem / 2.4rem | Cifras destacadas / números de los pasos |
 | `--fs-3xl` · `--fs-2xl` · `--fs-xl` | 1.35 · 1.3 · 1.2rem | h3 · cita · títulos de tarjeta |
 | `--fs-lg` · `--fs-md` | 1.15 · 1.1rem | Entradilla · antetítulo |
 | `--fs-body` | 1.0625rem (17px) | Cuerpo de texto |

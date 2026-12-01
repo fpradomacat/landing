@@ -21,7 +21,7 @@ test("carga sin errores de consola ni recursos rotos", async ({ page }) => {
 test("tiene un único h1 y las secciones principales", async ({ page }) => {
   await openPage(page);
   await expect(page.locator("h1")).toHaveCount(1);
-  for (const id of ["sesion", "para-quien", "sobre-mi", "precios", "preguntas", "practica", "reservar"]) {
+  for (const id of ["sesion", "para-quien", "sobre-mi", "formatos", "preguntas", "practica", "reservar"]) {
     await expect(page.locator(`#${id}`), `sección #${id}`).toHaveCount(1);
   }
 });

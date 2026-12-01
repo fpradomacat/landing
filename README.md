@@ -37,11 +37,11 @@ que abren la web en un navegador real, en escritorio (1364×757) y en móvil (37
 
 - **Carga:** sin errores de consola ni archivos rotos; `robots.txt`, sitemap e imágenes publicados.
 - **Maquetación:** sin scroll horizontal, el inicio llena la pantalla con el botón principal visible, foto en 4:5, los enlaces del menú
-  dejan el título bajo la cabecera, las tarjetas de Precios entran en pantalla, menú móvil y botón "Reservar".
+  dejan el título bajo la cabecera, las tarjetas de Formatos entran en pantalla, menú móvil y botón "Reservar".
 - **Enlaces:** reservas a Calendly en pestaña nueva, anclas internas válidas, Neyen, YouTube y email.
 - **Animaciones:** nada queda oculto tras el scroll, con movimiento reducido ni sin JavaScript; la flecha se oculta.
-- **SEO:** longitudes de título y descripción, Open Graph, y que los precios y las preguntas frecuentes
-  de los datos estructurados coincidan con la página.
+- **SEO:** longitudes de título y descripción, Open Graph, que no se publiquen precios (ni en la página
+  ni en los datos estructurados) y que las preguntas frecuentes de los datos estructurados coincidan con la página.
 - **Contenido:** sin palabras prohibidas por el brief (cura, sana, certificado, acreditado, garantiza…),
   descargo y contraindicaciones presentes, imágenes livianas y sin EXIF, textos alternativos.
 - **Accesibilidad:** WCAG 2.1 AA con axe (contraste, etiquetas, estructura).
@@ -86,14 +86,14 @@ git config core.hooksPath .githooks
 - [ ] **Política de sesiones**: cancelación (24 h), vigencia de paquetes y formas de pago.
 - [ ] **Testimonios**: la sección no existe. Añadirla solo con testimonios reales y con permiso.
 
-Precios de lanzamiento (hasta marzo 2027): 55 € suelta · 250 € (5) · 450 € (10), con vigencias de 4 y 8 meses.
-No mostrar un precio "anterior" tachado si nunca se cobró.
+La web no muestra precios (decisión de marketing, noviembre de 2026): se dan en la llamada gratuita o por email.
+Paquetes de 5 y 10 sesiones con vigencias de 4 y 8 meses.
 
 ## SEO
 
 - Título, descripción, Open Graph y Twitter en el `<head>` de `index.html`.
-- Datos estructurados (JSON-LD) con la persona, el servicio con sus precios y las preguntas frecuentes.
-  **Si cambias precios o preguntas frecuentes, actualízalos también ahí.**
+- Datos estructurados (JSON-LD) con la persona, el servicio (sin precios) y las preguntas frecuentes.
+  **Si cambias las preguntas frecuentes, actualízalas también ahí.**
 - `sitemap.xml`: actualizar `<lastmod>` cuando haya cambios de contenido importantes.
 - Tras publicar: dar de alta la web en [Google Search Console](https://search.google.com/search-console),
   enviar el sitemap y pedir la indexación de la URL. Validar los datos con la

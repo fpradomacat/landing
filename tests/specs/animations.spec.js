@@ -43,6 +43,6 @@ test.describe("sin JavaScript", () => {
     // Sin JS, evaluate no está disponible: comprobamos con locators
     if (hidden !== null) expect(hidden).toBe(0);
     await expect(page.locator(".about-text h2")).toBeVisible();
-    await expect(page.locator('#site-nav a[href="#precios"]')).toBeVisible();
+    await expect(page.locator('#site-nav a[href="#formatos"]')).toBeVisible();
   });
 });

@@ -41,15 +41,15 @@ test("datos estructurados válidos", async ({ page }) => {
   expect(types).toEqual(expect.arrayContaining(["WebSite", "Person", "ProfessionalService", "FAQPage"]));
 });
 
-test("los precios de los datos estructurados coinciden con los de la página", async ({ page }) => {
+test("no se muestran precios en la página ni en los datos estructurados", async ({ page }) => {
   await openPage(page);
+  const body = await page.locator("body").innerText();
+  expect(body, "decisión de marketing: los precios se dan en la llamada").not.toMatch(/\d\s*€|€\s*\d|\d+\s*euros/i);
   const graph = await jsonLd(page);
   const service = graph.find((n) => n["@type"] === "ProfessionalService");
-  const ldPrices = service.hasOfferCatalog.itemListElement
-    .map((o) => Number(o.price)).filter((p) => p > 0).sort((a, b) => a - b);
-  const pagePrices = (await page.locator(".price-amount").allTextContents())
-    .map((t) => Number(t.replace(/[^\d]/g, ""))).sort((a, b) => a - b);
-  expect(ldPrices).toEqual(pagePrices);
+  expect(service.priceRange).toBeUndefined();
+  const paid = (service.hasOfferCatalog?.itemListElement ?? []).filter((o) => Number(o.price) > 0);
+  expect(paid).toEqual([]);
 });
 
 test("las preguntas frecuentes de los datos estructurados coinciden con la página", async ({ page }) => {
